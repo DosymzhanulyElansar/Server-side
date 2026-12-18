@@ -1,0 +1,20 @@
+[
+  {
+    "id": "e14cc3d7-acd3-4fbe-90cd-80743e6e7bde",
+    "input": {
+      "weight": 70,
+      "height": 175,
+      "age": 20
+    },
+    "result": {
+      "bmi": 22.9,
+      "category": "normal",
+      "healthyWeightKg": {
+        "min": 56.7,
+        "max": 76.3
+      }
+    },
+    "createdAt": "2026-12-18T10:06:06.147Z",
+    "note": "Seed record: Anuar Yelansar, student ID 254693, SE-2522"
+  }
+]
