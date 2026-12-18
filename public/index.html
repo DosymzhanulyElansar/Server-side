@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BMI and healthy weight calculator</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Clinic BMI</a>
+    <nav>
+      <a href="/">Calculator</a>
+      <a href="/about">About</a>
+      <a href="/api/history">History (JSON)</a>
+    </nav>
+  </header>
+
+  <main class="card">
+    <h1>BMI and healthy weight range</h1>
+    <p class="lead">Enter your weight, height and age. Everything is calculated on the server.</p>
+
+    {{errors_summary}}
+
+    <!-- Placeholders like {{weight_min}} are filled by the server from lib/config.js,
+         so the client-side limits always equal the server-side limits. -->
+    <form method="post" action="/calculate">
+      <div class="field">
+        <label for="weight">Weight (kg)</label>
+        <input id="weight" name="weight" type="number" inputmode="decimal" required
+               min="{{weight_min}}" max="{{weight_max}}" step="0.1" value="{{weight}}">
+        {{weight_error}}
+      </div>
+
+      <div class="field">
+        <label for="height">Height (cm)</label>
+        <input id="height" name="height" type="number" inputmode="decimal" required
+               min="{{height_min}}" max="{{height_max}}" step="0.1" value="{{height}}">
+        {{height_error}}
+      </div>
+
+      <div class="field">
+        <label for="age">Age (years)</label>
+        <input id="age" name="age" type="number" inputmode="numeric" required
+               min="{{age_min}}" max="{{age_max}}" step="1" value="{{age}}">
+        {{age_error}}
+      </div>
+
+      <button type="submit">Calculate</button>
+    </form>
+  </main>
+
+  {{footer}}
+</body>
+</html>
