@@ -1,0 +1,1 @@
+export function logger(req,res,next){const t=process.hrtime.bigint();res.on('finish',()=>console.log(`${req.method} ${req.originalUrl} ${res.statusCode} ${(Number(process.hrtime.bigint()-t)/1e6).toFixed(1)}ms`));next();}
