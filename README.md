@@ -1,4 +1,23 @@
-# WT2 Assignment 1: BMI and Healthy Weight Calculator
+# WT2 Assignment 2: Clinic Appointments
+
+Variant 14, main resource Doctor. Student Anuar Yelansar, ID 254693, group SE-2522.
+
+Express 5 MVC app with EJS pages, doctor CRUD and read-only JSON endpoints. Run with `npm install` and `npm start`; use `npm run dev` for watch mode. The A1 BMI calculator remains at `/calculator` and `/api/calculate`.
+
+Doctor list supports case-insensitive search, specialty filtering, and sorting by name, specialty, room or experience. Room numbers are unique and duplicates return HTTP 409. The doctor JSON file is `data/doctors.json`.
+
+## Routes
+
+| Method | Path | Purpose |
+|---|---|---|
+| GET | `/` | Home |
+| GET/POST | `/doctors`, `/doctors/new` | List and create |
+| GET/POST | `/doctors/:id`, `/doctors/:id/edit` | Details and update |
+| POST | `/doctors/:id/delete` | Delete |
+| GET | `/api/doctors`, `/api/doctors/:id` | JSON reads |
+| GET | `/calculator`, `/api/calculate` | A1 BMI calculator |
+
+The A1 calculator documentation follows.
 
 - **Student:** Anuar Yelansar, student ID 254693, group SE-2522
 - **Variant 14:** Clinic Appointments
