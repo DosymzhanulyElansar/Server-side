@@ -1,0 +1,1 @@
+<%- include('partials/header',{title}) %><h1>BMI calculator</h1><form method="post" action="/calculate"><% for(const k of ['weight','height','age']){ %><label><%= k %><input name="<%= k %>" type="number" required value="<%= values[k]||'' %>"></label><% } %><button>Calculate</button></form><%- include('partials/footer') %>
