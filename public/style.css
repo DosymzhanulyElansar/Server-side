@@ -122,3 +122,27 @@ th { color: var(--muted); font-weight: 600; font-size: 0.9rem; }
   border-top: 1px solid var(--border);
   background: var(--card);
 }
+
+select {
+  width: 100%;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--text);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+select:focus { outline: 2px solid var(--primary); outline-offset: 1px; }
+fieldset {
+  margin: 12px 0 16px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+fieldset label { display: inline-flex; align-items: center; gap: 6px; margin: 4px 12px 4px 0; font-weight: 400; }
+input[type="checkbox"] { width: auto; }
+dl { display: grid; grid-template-columns: minmax(120px, 1fr) 2fr; gap: 8px 16px; }
+dt { color: var(--muted); font-weight: 600; }
+dd { margin: 0; }
+form { margin: 16px 0; }
+button { margin-top: 8px; }

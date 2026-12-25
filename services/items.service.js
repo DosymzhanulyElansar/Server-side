@@ -1,0 +1,7 @@
+import {randomUUID} from 'node:crypto';import * as repo from '../models/items.repository.js';
+export const specialties=['cardiology','dermatology','family-medicine','neurology','orthopedics','pediatrics'];
+export const all=repo.readAll;
+export async function list(q={}){if(q.sort&&!['fullName','experienceYears','specialty','room'].includes(q.sort))throw Object.assign(Error('Invalid sort.'),{status:400});if(q.order&&!['asc','desc'].includes(q.order))throw Object.assign(Error('Invalid order.'),{status:400});if(q.specialty&&!specialties.includes(q.specialty))throw Object.assign(Error('Invalid specialty.'),{status:400});let a=await all();a=a.filter(d=>(!q.specialty||d.specialty===q.specialty)&&(!q.q||`${d.fullName} ${d.specialty} ${d.room}`.toLowerCase().includes(q.q.toLowerCase())));let k=q.sort||'fullName',n=q.order==='desc'?-1:1;return a.sort((x,y)=>n*(typeof x[k]==='number'?x[k]-y[k]:String(x[k]).localeCompare(String(y[k]))));}
+export async function find(id){return (await all()).find(x=>x.id===id);}
+export async function save(data,id){let a=await all();if(a.some(x=>x.room.toLowerCase()===data.room.toLowerCase()&&x.id!==id))throw Object.assign(Error('Room is already assigned.'),{status:409,fieldErrors:{room:'Room is already assigned to another doctor.'}});let old=a.find(x=>x.id===id),now=new Date().toISOString(),d={...data,id:id||randomUUID(),createdAt:old?.createdAt||now,updatedAt:now};a=old?a.map(x=>x.id===id?d:x):[...a,d];await repo.writeAll(a);return d;}
+export async function remove(id){await repo.writeAll((await all()).filter(x=>x.id!==id));}

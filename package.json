@@ -1,9 +1,9 @@
 {
   "name": "wt2-v14-yelansar",
   "version": "1.0.0",
-  "description": "WT2 Assignment 1: BMI and healthy weight calculator (Variant 14, Clinic Appointments) on plain Node.js",
+  "description": "WT2 Assignment 2: Clinic appointments MVC application (Variant 14)",
   "type": "module",
-  "main": "server.js",
+  "main": "app.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
@@ -14,5 +14,8 @@
   },
   "author": "Anuar Yelansar (254693)",
   "license": "UNLICENSED",
-  "dependencies": {}
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0"
+  }
 }
