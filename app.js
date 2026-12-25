@@ -9,6 +9,6 @@ import {logger} from './middlewares/logger.js';
 import {notFound,errorHandler} from './middlewares/errors.js';
 const app=express();
 app.set('views',path.join(path.dirname(fileURLToPath(import.meta.url)),'views'));app.set('view engine','ejs');
-app.use(express.urlencoded({extended:false}));app.use(express.json());app.use(express.static('public'));
+app.use(express.urlencoded({extended:false}));app.use(express.json());app.use(express.static(path.join(path.dirname(fileURLToPath(import.meta.url)),'public'),{index:false}));
 app.use(logger);app.use('/',pages);app.use('/doctors',doctors);app.use('/api/doctors',api);app.use('/',calc);app.use(notFound);app.use(errorHandler);
 export default app;

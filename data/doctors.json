@@ -1,10 +1,127 @@
 [
-{"id":"d942d360-05c9-4e8f-95f0-42073a178001","fullName":"Anuar Yelansar","specialty":"family-medicine","experienceYears":4,"room":"101","workingDays":["Monday","Tuesday","Wednesday","Thursday","Friday"],"slotMinutes":20,"createdAt":"2026-12-01T09:00:00.000Z","updatedAt":"2026-12-01T09:00:00.000Z"},
-{"id":"d942d360-05c9-4e8f-95f0-42073a178002","fullName":"Aigerim Saparova","specialty":"cardiology","experienceYears":12,"room":"102","workingDays":["Monday","Tuesday","Wednesday","Thursday"],"slotMinutes":30,"createdAt":"2026-12-01T09:00:00.000Z","updatedAt":"2026-12-01T09:00:00.000Z"},
-{"id":"d942d360-05c9-4e8f-95f0-42073a178003","fullName":"Nurlan Bekov","specialty":"dermatology","experienceYears":9,"room":"103","workingDays":["Monday","Wednesday","Friday"],"slotMinutes":20,"createdAt":"2026-12-01T09:00:00.000Z","updatedAt":"2026-12-01T09:00:00.000Z"},
-{"id":"d942d360-05c9-4e8f-95f0-42073a178004","fullName":"Dana Karimova","specialty":"neurology","experienceYears":15,"room":"104","workingDays":["Tuesday","Wednesday","Thursday"],"slotMinutes":40,"createdAt":"2026-12-01T09:00:00.000Z","updatedAt":"2026-12-01T09:00:00.000Z"},
-{"id":"d942d360-05c9-4e8f-95f0-42073a178005","fullName":"Ruslan Iskakov","specialty":"orthopedics","experienceYears":18,"room":"105","workingDays":["Monday","Tuesday","Friday"],"slotMinutes":30,"createdAt":"2026-12-01T09:00:00.000Z","updatedAt":"2026-12-01T09:00:00.000Z"},
-{"id":"d942d360-05c9-4e8f-95f0-42073a178006","fullName":"Madina Kassenova","specialty":"pediatrics","experienceYears":7,"room":"106","workingDays":["Monday","Wednesday","Thursday","Friday"],"slotMinutes":20,"createdAt":"2026-12-01T09:00:00.000Z","updatedAt":"2026-12-01T09:00:00.000Z"},
-{"id":"d942d360-05c9-4e8f-95f0-42073a178007","fullName":"Timur Alimov","specialty":"family-medicine","experienceYears":3,"room":"107","workingDays":["Tuesday","Thursday","Saturday"],"slotMinutes":15,"createdAt":"2026-12-01T09:00:00.000Z","updatedAt":"2026-12-01T09:00:00.000Z"},
-{"id":"d942d360-05c9-4e8f-95f0-42073a178008","fullName":"Zarina Omarova","specialty":"cardiology","experienceYears":22,"room":"108","workingDays":["Monday","Tuesday","Wednesday","Friday"],"slotMinutes":30,"createdAt":"2026-12-01T09:00:00.000Z","updatedAt":"2026-12-01T09:00:00.000Z"}
+  {
+    "id": "d942d360-05c9-4e8f-95f0-42073a178001",
+    "fullName": "Anuar Yelansar",
+    "specialty": "family-medicine",
+    "experienceYears": 4,
+    "room": "101",
+    "workingDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "d942d360-05c9-4e8f-95f0-42073a178002",
+    "fullName": "Aigerim Saparova",
+    "specialty": "cardiology",
+    "experienceYears": 12,
+    "room": "102",
+    "workingDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "slotMinutes": 30,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "d942d360-05c9-4e8f-95f0-42073a178003",
+    "fullName": "Nurlan Bekov",
+    "specialty": "dermatology",
+    "experienceYears": 9,
+    "room": "103",
+    "workingDays": [
+      "Monday",
+      "Wednesday",
+      "Friday"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "d942d360-05c9-4e8f-95f0-42073a178004",
+    "fullName": "Dana Karimova",
+    "specialty": "neurology",
+    "experienceYears": 15,
+    "room": "104",
+    "workingDays": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "slotMinutes": 40,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "d942d360-05c9-4e8f-95f0-42073a178005",
+    "fullName": "Ruslan Iskakov",
+    "specialty": "orthopedics",
+    "experienceYears": 18,
+    "room": "105",
+    "workingDays": [
+      "Monday",
+      "Tuesday",
+      "Friday"
+    ],
+    "slotMinutes": 30,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "d942d360-05c9-4e8f-95f0-42073a178006",
+    "fullName": "Madina Kassenova",
+    "specialty": "pediatrics",
+    "experienceYears": 7,
+    "room": "106",
+    "workingDays": [
+      "Monday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "slotMinutes": 20,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "d942d360-05c9-4e8f-95f0-42073a178007",
+    "fullName": "Timur Alimov",
+    "specialty": "family-medicine",
+    "experienceYears": 3,
+    "room": "107",
+    "workingDays": [
+      "Tuesday",
+      "Thursday",
+      "Saturday"
+    ],
+    "slotMinutes": 15,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "d942d360-05c9-4e8f-95f0-42073a178008",
+    "fullName": "Zarina Omarova",
+    "specialty": "cardiology",
+    "experienceYears": 22,
+    "room": "108",
+    "workingDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday"
+    ],
+    "slotMinutes": 30,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  }
 ]
