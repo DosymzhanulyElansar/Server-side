@@ -1,3 +1,8 @@
+import expressApp from './app.js';
+if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
+  expressApp.listen(Number(process.env.PORT) || 3000);
+  process.argv[1] = '';
+}
 // Plain Node.js HTTP server (no Express). Routes live in one table: "METHOD /path" -> handler.
 
 import http from 'node:http';

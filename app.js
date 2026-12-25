@@ -1,0 +1,14 @@
+import express from 'express';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import pages from './routes/pages.routes.js';
+import doctors from './routes/items.routes.js';
+import api from './routes/api.routes.js';
+import calc from './routes/calculator.routes.js';
+import {logger} from './middlewares/logger.js';
+import {notFound,errorHandler} from './middlewares/errors.js';
+const app=express();
+app.set('views',path.join(path.dirname(fileURLToPath(import.meta.url)),'views'));app.set('view engine','ejs');
+app.use(express.urlencoded({extended:false}));app.use(express.json());app.use(express.static('public'));
+app.use(logger);app.use('/',pages);app.use('/doctors',doctors);app.use('/api/doctors',api);app.use('/',calc);app.use(notFound);app.use(errorHandler);
+export default app;
